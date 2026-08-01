@@ -1,0 +1,6 @@
+{
+  "name": "Artisan Roast Café",
+  "description": "A modern café e-commerce application featuring online menu ordering, live order status tracking, AI Barista recommendations, customer profiles, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
